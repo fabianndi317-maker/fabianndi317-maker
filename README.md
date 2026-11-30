@@ -2,7 +2,7 @@
   <img data-importer="image" height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
 </div>
 
-<h1 align="center">👋 Hi, I'm ganteng Daffa Abian Aqilahadi</h1>
+<h1 align="center">👋 Hi, I'm Daffa Abian Aqilahadi ganteng</h1>
 
 ### AI & Automation Enthusiast | Python Developer | Digital Technology Explorer
 
